@@ -3,9 +3,12 @@
 <a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=for-the-badge&label=%E0%AC%98(%E0%A9%AD%CB%8A%E1%B5%95%CB%8B)%E0%A9%AD&extraCount=1000&color=725633&labelColor=FFF046"/></a>
 </sub>
 </p>
+<p align="center">
+⠀⠀⠀
+</p>
 
 <p align="center">
-${\color{#FFF046}\text{COLOUR⠀OUR⠀TREE}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
+${\color{#FFF046}\text{colour⠀our⠀tree⠀->}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
 </p>
 
 <p align="center">
