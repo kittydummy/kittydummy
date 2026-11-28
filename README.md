@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-${\color{#FFF046}\text{colour⠀our⠀tree⠀->}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
+${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
 </p>
 
 <p align="center">
