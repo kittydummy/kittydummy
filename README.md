@@ -5,12 +5,7 @@
 </p>
 
 <p align="center">
-${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a> <br> <div align="center">
-<details>
-<summary>${\color{#FFFFFF}\text{bark}}$</summary>
-  ${\color{#FFF046}\text{Dniuf suggested cos we like constantly burnt out and busy with my academic life . BUT GREAT NEWS TO THE PUBLIC! WE GOT ACCEPTED INTO MED SCHOOL !}}$
-  </details>
-</div>
+${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
 </p>
 
 <p align="center">
@@ -52,6 +47,13 @@ ${\color{#FFF046}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#FF
 </p>
 
 <p align="center">
-${\color{#FFF583}\text{thank⠀you}}$ <br> <a href="https://github.com/title-town">(💛)</a> <br> ${\color{#FFDC3F}\text{[semi⠀active]}}$
+${\color{#FFF583}\text{thank⠀you}}$ <br> <a href="https://github.com/title-town">(💛)</a> <br> <p align="center">
+<div align="center">
+<details>
+<summary>${\color{#FFFFFF}\text{semi⠀active}}$</summary>
+  ${\color{#FFF046}\text{dniuf⠀/⠀dniuid⠀suggested⠀we're⠀always}}$ <br>⠀ ${\color{#FFF046}\text{mentally⠀drained⠀and⠀burnt⠀out⠀from⠀academic⠀and⠀personal⠀life}}$ <br> ${\color{#FFDC3F}\text{stay⠀safe⠀everynyan⠀and⠀everypuppy}}$
+  </details>
+</div>
+</p>
 </p>
 
