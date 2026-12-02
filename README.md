@@ -5,7 +5,12 @@
 </p>
 
 <p align="center">
-${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
+${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a> <br> <div align="center">
+<details>
+<summary>${\color{#FFFFFF}\text{bark}}$</summary>
+  ${\color{#FFF046}\text{Dniuf suggested cos we like constantly burnt out and busy with my academic life . BUT GREAT NEWS TO THE PUBLIC! WE GOT ACCEPTED INTO MED SCHOOL !}}$
+  </details>
+</div>
 </p>
 
 <p align="center">
