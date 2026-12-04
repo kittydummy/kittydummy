@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://decomytree.net/t/Tqktkj">🎄</a>
+${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">🎄</a>
 </p>
 
 <p align="center">
