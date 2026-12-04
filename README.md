@@ -51,7 +51,7 @@ ${\color{#FFF583}\text{thank⠀you}}$ <br> <a href="https://github.com/title-tow
 <div align="center">
 <details>
 <summary>${\color{#FFFFFF}\text{semi⠀active}}$</summary>
-  ${\color{#FFF046}\text{dniuf⠀/⠀dniuid⠀suggested⠀we're⠀always}}$ <br>⠀ ${\color{#FFF046}\text{mentally⠀drained⠀and⠀burnt⠀out⠀from⠀academic⠀and⠀personal⠀life}}$ <br> ${\color{#FFDC3F}\text{stay⠀safe⠀everynyan⠀and⠀everypuppy}}$
+  ${\color{#FFF046}\text{dniuf⠀/⠀dniuid⠀suggested⠀bc}}$ <br>⠀ ${\color{#FFF046}\text{we're⠀burnt⠀out⠀from⠀academic⠀and⠀personal⠀life}}$ <br> ${\color{#FFDC3F}\text{stay⠀safe⠀everynyan⠀and⠀everypuppy}}$
   </details>
 </div>
 </p>
