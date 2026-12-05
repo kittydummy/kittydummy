@@ -17,7 +17,7 @@ ${\color{#FFF046}\text{colour⠀our}}$⠀<a href="https://colormytree.me/2026/01
 </p>
 
 <p align=center>
-<img src="https://github.com/kittydummy/kittydummy/blob/9df5bee5582cd342cad5091396eeada31ce2c44a/rudolph_player.webp" width=390>
+<img src="https://github.com/kittydummy/kittydummy/blob/9df5bee5582cd342cad5091396eeada31ce2c44a/rudolph_player.webp" width=370>
 </p>
 <p align="center">
 <sub>
