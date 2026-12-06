@@ -14,7 +14,7 @@ Guys sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">t
 
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&height=30&pause=20&color=C0448F&center=true&vCenter=true&width=290&lines=%22Don't+be+selfish.%22;%22Get+up.%22" />
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&height=30&pause=20&color=E8EEE6&center=true&vCenter=true&width=290&lines=%22Don't+be+selfish.%22;%22Get+up.%22" />
 </p>
 
 <p align="center">
