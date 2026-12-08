@@ -1,4 +1,4 @@
-Guys sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</a> pls *pleads and paws at you * // README will look odd on mobile Sorry
+sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</a> we sign back (if we can identify you) // README will look odd on mobile Sorry
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/5db1c460c33d867ef780f713c58c60f8b7e4c01e/div1.webp">
 </p>
