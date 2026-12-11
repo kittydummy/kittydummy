@@ -41,7 +41,7 @@ ${\color{#AE3F85}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#8F
 </p>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/4313001ba2ff95f69513061cc3f01c335b7e0599/Untitled66_20261206195026.webp"width=310> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://rentry.co/evawuffz">rentry</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
+<img src="https://github.com/kittydummy/kittydummy/blob/4313001ba2ff95f69513061cc3f01c335b7e0599/Untitled66_20261206195026.webp"width=310> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
 </p>
 
 <p align="center">
