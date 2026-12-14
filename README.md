@@ -45,13 +45,10 @@ ${\color{#CDCED0}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#93
 </p>
 
 <p align="center">
-⠀ ⠀
-
-
+<img src="https://github.com/kittydummy/kittydummy/blob/2bd6fcdb3b337311d34344795fe24ef96deba4bf/0c0068f78bd8c5f026933aa882f148ff%20(1).png" width=170>
 </p>
 ⠀ ⠀
 
-⠀ ⠀
 
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/87fda523b4f8537503f41b5da2f96d25806d41d1/dhead%202.webp">
