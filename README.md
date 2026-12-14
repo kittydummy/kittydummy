@@ -24,7 +24,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">  
-<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%98%85&color=F5C049&labelColor=F04141"/></a>
+<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?label=%E2%9C%A6&color=FCD16B&labelColor=DE3240"/></a>
 </p>
 
 <p align="center">
