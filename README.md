@@ -7,7 +7,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 ⠀
 ⠀
 ⠀
-<img align='right' width=360 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
+<img align='right' width=330 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
 
 <p align="center">
 ⠀
@@ -24,7 +24,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">  
-<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%9C%A6&extraCount=1354&color=FCDC5C&labelColor=DC3444"/></a>
+<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%9C%A6&extraCount=1354&color=FCDC5C&labelColor=F4ECEC"/></a>
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ ${\color{#FCD46C}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#FA
 </p>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/Untitled87_20261214212950.webp" width=150>
+<img src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/Untitled87_20261214212950.webp" width=130>
 </p>
 
 
