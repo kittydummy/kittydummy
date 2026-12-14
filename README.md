@@ -33,7 +33,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">
-${\color{#F2DD4E}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#F2CE4E}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
+${\color{#F2DD4E}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#E8C341}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
 </p>
 <p align="center">
 ⠀
