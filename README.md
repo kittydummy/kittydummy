@@ -16,7 +16,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 
 ⠀
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Comic+Sans+MS&size=25&height=30&pause=20&color=F4ECEC&center=true&vCenter=true&width=290&lines=%22What's+the+time?%22;%22Playtime!%22" />
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&height=30&pause=20&color=F4ECEC&center=true&vCenter=true&width=290&lines=%22What's+the+time?%22;%22Playtime!%22" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">  
-<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%98%85&color=FAA748&labelColor=FCD46C"/></a>
+<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%98%85&color=F5C049&labelColor=F04141"/></a>
 </p>
 
 <p align="center">
