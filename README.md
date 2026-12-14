@@ -7,7 +7,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 ⠀
 ⠀
 ⠀
-<img align='right' width=320 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
+<img align='right' width=327 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
 
 <p align="center">
 ⠀
@@ -24,7 +24,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">  
-<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%98%85&color=DC3444&labelColor=FCDC5C"/></a>
+<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%98%85&color=FAA748&labelColor=FCD46C"/></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">
-${\color{#FCD46C}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#FACD57}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
+${\color{#FCD46C}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#E6BB53}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
 </p>
 <p align="center">
 ⠀
