@@ -49,11 +49,14 @@ ${\color{#CDCED0}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#93
 </p>
 ⠀ ⠀
 <details align="center">
+<sub>
 <summary>$\color{#CDCED0}\large\textbf{thank⠀you}$</summary>
-
+⠀ ⠀
+⠀ ⠀
 <p align="center">
 <a href="https://github.com/title-town">title-town</a>⠀,⠀<a href="https://github.com/pt-everypony">pt-everypony</a>⠀,⠀<a href="https://github.com/music-town">music-town</a>⠀,⠀<a href="https://github.com/pt-players">pt-players</a>
 </p>
+</sub>
 </details>
 
 <p align="center">
