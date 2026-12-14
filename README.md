@@ -1,13 +1,13 @@
 sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</a> we sign back (if we can identify you) // README will look odd on mobile Sorry
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/ba73a5110b3822c1eb5ecccbe9963164bb2db015/dummy%20header%201.webp">
+<img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/red.webp">
 </p>
 
 ⠀
 ⠀
 ⠀
 ⠀
-<img align='right' width=360 src="https://github.com/kittydummy/kittydummy/blob/87fda523b4f8537503f41b5da2f96d25806d41d1/dummy_gificon-ezgif.com-remove-background.gif">
+<img align='right' width=360 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
 
 <p align="center">
 ⠀
@@ -16,7 +16,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 
 ⠀
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&height=30&pause=20&color=F8F8F8&center=true&vCenter=true&width=290&lines=%22Oh,+did+you+need+help?%22;%22I+could+do+that.%22" />
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&height=30&pause=20&color=F4ECEC&center=true&vCenter=true&width=290&lines=%22What's+the+time?%22;%22Playtime!%22" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">  
-<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%9C%A6&extraCount=1354&color=A09D9D&labelColor=505050"/></a>
+<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%E2%9C%A6&extraCount=1354&color=FCDC5C&labelColor=DC3444"/></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">
-${\color{#CDCED0}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#939393}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
+${\color{#FCD46C}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#FACD57}\text{dnc⠀and⠀no⠀inspo⠀strictly}}$
 </p>
 <p align="center">
 ⠀
@@ -41,11 +41,11 @@ ${\color{#CDCED0}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#93
 </p>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/87fda523b4f8537503f41b5da2f96d25806d41d1/divider%202..webp"width=310> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
+<img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/eeeeeeeeeeeeeeeeeee.webp"width=310> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
 </p>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/2bd6fcdb3b337311d34344795fe24ef96deba4bf/0c0068f78bd8c5f026933aa882f148ff%20(1).png" width=170>
+<img src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/Untitled87_20261214212950.webp" width=150>
 </p>
 
 
@@ -57,5 +57,5 @@ ${\color{#CDCED0}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#93
 </details>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/87fda523b4f8537503f41b5da2f96d25806d41d1/dhead%202.webp">
+<img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/blu.webp">
 </p>
