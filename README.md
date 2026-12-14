@@ -52,6 +52,7 @@ ${\color{#CDCED0}\text{usually⠀nonverbal⠀unless⠀close}}$ <br> ${\color{#93
 <details align="center">
 <summary>$\color{#CDCED0}\large\textbf{⠀}$</summary>
 <p align="center">
+⠀
 <a href="https://github.com/title-town">title-town</a>⠀,⠀<a href="https://github.com/pt-everypony">pt-everypony</a>⠀,⠀<a href="https://github.com/music-town">music-town</a>⠀,⠀<a href="https://github.com/pt-players">pt-players</a>
 </p>
 </details>
