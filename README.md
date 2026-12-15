@@ -16,7 +16,6 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 <p align="center">
 ⠀
 </p>
-⠀⠀
 <p align="center">
 ${\color{#FCDC5C}\text{ᥱvᥲn}}$⠀ ${\color{#F4ECEC}\text{ou}}$⠀ ${\color{#F5C351}\text{plᥲyᥱr}}$ <br>
 ${\color{#DC3444}\text{thᥱy}}$⠀ ${\color{#F4ECEC}\text{ノ}}$⠀ ${\color{#444CB4}\text{thᥱm}}$⠀ ${\color{#FCDC5C}\text{only}}$ <br>⠀<br>
