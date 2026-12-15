@@ -1,4 +1,4 @@
-sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</a> we sign back (if we can identify you) // README will look odd on mobile Sorry
+sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">trᥱᥱ</a> wᥱ sign bᥲck (if we cᥲn identify you) // README will look odd on mobilᥱ Sorry
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/94193a94028242fb6555a95ecf8891ace695676b/red%20(1).webp">
 </p>
