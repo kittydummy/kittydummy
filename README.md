@@ -4,7 +4,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 </p>
 
 <p align="center">  
-<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?label=%E2%9C%A6&color=FCD16B&labelColor=DE3240"/></a>
+<a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%C6%90%3D3&color=FCDC5C&labelColor=DC3444"/></a>
 </p>
 ⠀
 <img align='right' width=335 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
@@ -13,14 +13,11 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 ⠀
 
 </p>
+⠀⠀
 <p align="center">
-⠀
-
-</p>
-<p align="center">
-${\color{#FCDC5C}\text{evᥲn}}$⠀ ${\color{#F4ECEC}\text{ou}}$⠀ ${\color{#F5C351}\text{plᥲyer}}$ <br>
-${\color{#DC3444}\text{they}}$⠀ ${\color{#F4ECEC}\text{ノ}}$⠀ ${\color{#444CB4}\text{them}}$⠀ ${\color{#FCDC5C}\text{only}}$ <br>⠀<br>
-${\color{#F5C351}\text{usuᥲlly nonverbᥲl unless close}}$ <br>
+${\color{#FCDC5C}\text{ᥱvᥲn}}$⠀ ${\color{#F4ECEC}\text{ou}}$⠀ ${\color{#F5C351}\text{plᥲyᥱr}}$ <br>
+${\color{#DC3444}\text{thᥱy}}$⠀ ${\color{#F4ECEC}\text{ノ}}$⠀ ${\color{#444CB4}\text{thᥱm}}$⠀ ${\color{#FCDC5C}\text{only}}$ <br>⠀<br>
+${\color{#F5C351}\text{usuᥲlly nonvᥱrbᥲl unlᥱss closᥱ}}$ <br>
 ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444CB4}\text{ᥲspd}}$
 </p>
 
@@ -32,10 +29,6 @@ ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444C
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fsjgpx77ltggjjj7z7y2hred7u&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
   </a>
-</p>
-⠀
-
-</p>
 
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/eeeeeeeeeeeeeeeeeee.webp"width=310> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
@@ -52,7 +45,10 @@ ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444C
 <sub> <a href="https://github.com/title-town">title-town</a>⠀,⠀<a href="https://github.com/pt-everypony">pt-everypony</a>⠀,⠀<a href="https://github.com/music-town">music-town</a>⠀,⠀<a href="https://github.com/pt-players">pt-players</a> </sub>
 </p>
 </details>
+<p align="center">
+⠀
 
+</p>
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/blu.webp">
 </p>
