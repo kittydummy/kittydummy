@@ -49,8 +49,5 @@ ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444C
 </details>
 
 <p align="center">
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-</p>
-<p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/blu.webp">
 </p>
