@@ -14,6 +14,10 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 
 </p>
 <p align="center">
+⠀
+
+</p>
+<p align="center">
 ${\color{#FCDC5C}\text{evᥲn}}$⠀ ${\color{#F4ECEC}\text{ou}}$⠀ ${\color{#DC3444}\text{plᥲyer}}$ <br>
 ${\color{#DC3444}\text{they}}$⠀ ${\color{#F4ECEC}\text{ノ}}$⠀ ${\color{#428FDD}\text{them}}$⠀ ${\color{#FCDC5C}\text{only}}$ <br>⠀<br>
 ${\color{#F5C351}\text{usuᥲlly nonverbᥲl unless close}}$ <br>
