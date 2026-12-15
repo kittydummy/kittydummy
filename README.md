@@ -34,7 +34,7 @@ ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444C
   </a>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/eeeeeeeeeeeeeeeeeee.webp"width=310> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
+<img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/eeeeeeeeeeeeeeeeeee.webp"width=325> <br> <sub> <a href="https://kittydummy.atabook.org/">新book</a>⠀∙⠀<a href="https://evanellaz.straw.page/">strawp</a>⠀∙⠀<a href="https://guns.lol/puppybutch">guns</a> </sub>
 </p>
 
 <p align="center">
