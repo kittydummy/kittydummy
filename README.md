@@ -6,15 +6,14 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 <p align="center">  
 <a href="https://hits.sh/github.com/kittydummy/"><img alt="Hits" src="https://hits.sh/github.com/kittydummy.svg?style=plastic&label=%C6%90%3D3&color=FCDC5C&labelColor=DC3444"/></a>
 </p>
-⠀
-<img align='right' width=335 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
+<img align='right' width=350 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
 
 <p align="center">
 ⠀
 
 </p>
 <p align="center">
-⠀
+<img src="https://github.com/kittydummy/kittydummy/blob/9db9758ce1582a8e48f13d4f03eb4ec87bf141c7/Untitled85_20261214184613.webp" width=40>
 </p>
 ⠀
 <p align="center">
