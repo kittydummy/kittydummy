@@ -13,19 +13,20 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</
 ⠀
 
 </p>
-
 <p align="center">
-${\color{#FCDC5C}\text{evᥲn}}$⠀${\color{#F4ECEC}\text{ou}}$⠀${\color{#E8C556}\text{plᥲyer}}$ <br> ${\color{#FCDC5C}\text{⠀⠀⠀⠀⠀⠀they⠀ノ⠀them⠀only}}$
+${\color{#FCDC5C}\text{evᥲn}}$⠀ ${\color{#F4ECEC}\text{ou}}$⠀ ${\color{#DC3444}\text{plᥲyer}}$ <br>
+${\color{#DC3444}\text{they}}$⠀ ${\color{#F4ECEC}\text{ノ}}$⠀ ${\color{#428FDD}\text{them}}$⠀ ${\color{#FCDC5C}\text{only}}$ <br>⠀<br>
+${\color{#F5C351}\text{usuᥲlly nonverbᥲl unless close}}$ <br>
+${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444CB4}\text{ᥲspd}}$
 </p>
 
-<p align="center">
+<sub>
 ⠀
-
-</p>
+</sub>
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fsjgpx77ltggjjj7z7y2hred7u&cover_image=true&theme=novatorem&show_offline=false&background_color=f74545&interchange=true&profanity=false&hide_remaster=false&bar_color=ffe642&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fsjgpx77ltggjjj7z7y2hred7u&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=true&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
   </a>
 </p>
 ⠀
@@ -37,7 +38,7 @@ ${\color{#FCDC5C}\text{evᥲn}}$⠀${\color{#F4ECEC}\text{ou}}$⠀${\color{#E8C5
 </p>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/Untitled87_20261214212950.webp" width=130>
+<img src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/Untitled87_20261214212950.webp" width=100>
 </p>
 
 
