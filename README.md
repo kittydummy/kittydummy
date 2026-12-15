@@ -14,7 +14,7 @@ sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">trᥱ�
 
 </p>
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/9db9758ce1582a8e48f13d4f03eb4ec87bf141c7/Untitled85_20261214184613.webp" width=35>
+<img src="https://github.com/kittydummy/kittydummy/blob/9d4578894e1a824d0465f7d859450af38c569f35/Untitled85_20261214184613%20(1).webp" width=35>
 </p>
 ⠀
 <p align="center">
