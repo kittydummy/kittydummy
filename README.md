@@ -1,6 +1,6 @@
 sign our <a href="https://colormytree.me/2026/01M917EXTW1BEAM498DXBVJG2G">tree</a> we sign back (if we can identify you) // README will look odd on mobile Sorry
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/red.webp">
+<img src="https://github.com/kittydummy/kittydummy/blob/94193a94028242fb6555a95ecf8891ace695676b/red%20(1).webp">
 </p>
 
 <p align="center">  
@@ -50,5 +50,5 @@ ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444C
 </details>
 
 <p align="center">
-<img src="https://github.com/kittydummy/kittydummy/blob/6100f33e2d50186f5ed4d16958eeada1dd200499/blu.webp">
+<img src="https://github.com/kittydummy/kittydummy/blob/94193a94028242fb6555a95ecf8891ace695676b/blu%20(1).webp">
 </p>
