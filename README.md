@@ -1,4 +1,4 @@
- // README will look odd on mobilᥱ Sorry
+Please buy me redbull // README will look odd on mobilᥱ Sorry
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/94193a94028242fb6555a95ecf8891ace695676b/red%20(1).webp">
 </p>
