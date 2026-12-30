@@ -4,6 +4,7 @@
 </p>
 
 <img align='right' width=370 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
+⠀⠀
 <p align="center">
 ⠀
 </p>
