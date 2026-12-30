@@ -44,7 +44,7 @@ ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444C
 <sub> <a href="https://github.com/title-town">titlᥱ-town</a>⠀,⠀<a href="https://github.com/pt-everypony">pt-ᥱvᥱrypony</a>⠀,⠀<a href="https://github.com/music-town">music-town</a>⠀,⠀<a href="https://github.com/pt-players">pt-plᥲyᥱrs</a> <br> <a href="https://github.com/pt-pokemon">pt-pokᥱmon</a> </sub>
 </p>
 </details>
-
+⠀
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/94193a94028242fb6555a95ecf8891ace695676b/blu%20(1).webp">
 </p>
