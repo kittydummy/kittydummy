@@ -11,10 +11,6 @@ Please buy me redbull // README will look odd on mobilᥱ Sorry
 </p>
 <img align='right' width=340 src="https://github.com/kittydummy/kittydummy/blob/0d89436c230fd2a257ef73eee928b4e6c6646f2b/New_Project_33BEBFA-ezgif.com-effects.gif">
 
-<p align="center">
-⠀
-
-</p>
 ⠀
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/9d4578894e1a824d0465f7d859450af38c569f35/Untitled85_20261214184613%20(1).webp" width=30>
