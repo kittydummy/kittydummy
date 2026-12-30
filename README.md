@@ -41,7 +41,7 @@ ${\color{#DC3444}\text{sys}}$⠀ ${\color{#F4ECEC}\text{⏖}}$⠀ ${\color{#444C
 <details align="center">
 <summary>$\color{#CDCED0}\large\textbf{⠀}$</summary>
 <p align="center">
-<sub> <a href="https://github.com/title-town">title-town</a>⠀,⠀<a href="https://github.com/pt-everypony">pt-everypony</a>⠀,⠀<a href="https://github.com/music-town">music-town</a>⠀,⠀<a href="https://github.com/pt-players">pt-players</a> <br> <a href="https://github.com/pt-pokemon">pt-pokemon</a> </sub>
+<sub> <a href="https://github.com/title-town">titlᥱ-town</a>⠀,⠀<a href="https://github.com/pt-everypony">pt-ᥱvᥱrypony</a>⠀,⠀<a href="https://github.com/music-town">music-town</a>⠀,⠀<a href="https://github.com/pt-players">pt-plᥲyᥱrs</a> <br> <a href="https://github.com/pt-pokemon">pt-pokᥱmon</a> </sub>
 </p>
 </details>
 
