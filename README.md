@@ -1,4 +1,4 @@
-<sub> ${\color{#F4ECEC}\text{ im plᥲyᥱr irl! dbls dni | rᥱᥲdmᥱ will look odd on mobilᥱ}}$ </sub>
+<sub> ${\color{#F4ECEC}\text{ im plᥲyᥱr irl ! dbls dni | rᥱᥲdmᥱ will look odd on mobilᥱ}}$ </sub>
 <p align="center">
 <img src="https://github.com/kittydummy/kittydummy/blob/94193a94028242fb6555a95ecf8891ace695676b/red%20(1).webp">
 </p>
